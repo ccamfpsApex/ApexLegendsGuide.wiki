@@ -1,5 +1,5 @@
 <details>
-  <summary>Click to expand!</summary>
+  <summary>Table of Contents</summary>
   
   ### Heading
   1. Introduction & Outcomes
