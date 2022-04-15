@@ -1,9 +1,2 @@
-<details>
-  <summary>Table of Contents</summary>
-  
-  ### Heading
-  1. <href>Home</href>
-  2. list
-     * With some
-     * Sub bullets
-</details>
+* [Home](https://github.com/ccamfpsApex/ApexLegendsGuide/wiki)
+* [Endzone & Ring Prediction](https://github.com/ccamfpsApex/ApexLegendsGuide/wiki/Endzone-&-Ring-Prediction)
