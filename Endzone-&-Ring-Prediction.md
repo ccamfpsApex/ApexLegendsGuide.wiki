@@ -1,1 +1,1 @@
-1234 predicting zones is easy
+Predicting endzones in Apex Legends is key to consistent success for both zone and edge teams in **_competitive _** Apex. Predicting zones in ranked will be addressed below.
