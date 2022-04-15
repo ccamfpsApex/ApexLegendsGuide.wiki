@@ -1,7 +1,6 @@
 Predicting endzones in Apex Legends is key to consistent success for both zone and edge teams in **competitive** Apex. Predicting zones in ranked is of little importance and will be discussed below.
 
 Let's lay out some things about rings and zones:
-
 <table class="wikitable" style="text-align: center">
 
 <tbody><tr>
