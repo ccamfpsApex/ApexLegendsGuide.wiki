@@ -52,3 +52,5 @@ Let's lay out some things about rings and zones:
 <td>25</td>
 <td>0.05 m
 </td></tr></tbody></table>
+
+Before Ring 1 is shown, there's a minute at the beginning of the game where nothing is shown on the map. Ring 2 information can still be scanned at this time.
