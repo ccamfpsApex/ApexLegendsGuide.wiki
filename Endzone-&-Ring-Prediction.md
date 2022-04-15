@@ -1,8 +1,17 @@
 Predicting endzones in Apex Legends is key to consistent success for both zone and edge teams in **competitive** Apex. Predicting zones in ranked is of little importance and will be discussed below.
 
-At the start of Season 6 the algorithm for how zones pulled was changed by the developers. After that point, many teams stated that predicting zones was too hard, impossible, and started to ditch the strategy entirely. Today some folks in the pro community still think that. However, that is not true, zones can be predicted with greater than 90% accuracy in the current system. Gnaske from the EMEA region predicted with >90% accuracy in a tournament a few months after the zone changes which told me that somebody had figured out a way to predict them with high degrees of success. Since that time other folks have claimed high accuracy for predicting endzones such as Raven, Teq, SeaLion, ZDavis, & myself. I'm sure there are others out there not listed here who can also predict with high accuracy.
+At the start of Season 6 the algorithm for how zones pulled was changed by the developers. After that point, many teams stated that predicting zones was too hard, impossible, and started to ditch the strategy entirely. Today some folks in the pro community still think that. However, that is not true, zones can be predicted with greater than 90% accuracy in the current system. Gnaske from the EMEA region predicted with >90% accuracy in a tournament a few months after the zone changes which gave evidence that somebody had figured out a way to predict them with high degrees of success. Since that time other folks have claimed high accuracy for predicting endzones such as Raven, Teq, SeaLion, ZDavis, & myself. I'm sure there are others out there not listed who can also predict with high accuracy.
 
-Let's lay out some things about rings and zones:
+# What are the constraints and what do we know about how zones work?
+1. The endzone for a game is chosen at the start of the game, the rest of the rings are built up in reverse from the endzone from Ring 6 to 1.
+2. For any Ring, more than 50% of the ring will be playable space. Rings pull away from mountains, out of bounds areas, and PvE areas. These areas can influence ring pulls and generally make prediction harder.
+3. There are a finite number of endzones and they are **not** evenly spread around the map. They are clustered, more on this later.
+4. Zones typically don't end in buildings as to avoid heal offs. Most heal off zones have been removed.
+5. When the endzone is further from the center of the map, it's more likely to continue pulling that direction. Think zones that end in Trials, Thermal, Lava City, Dome, Climitizer. When it's closer to the center of the map, there's more variance in the zones. Think Harvester, Frag, Landslide, Lava Siphon.
+6. When the edge of the next zone is touching the edge of the current zone, it's very likely to continue pulling that direction and not center up. If there is a gap, no matter how small, between the edges of the current zone and next, it will pull more towards the center.
+7. There are "random" zonepulls that can drastically affect the endzone. These are not entirely random however as the zone can still be predicted, it's simply a matter of _when_ this occurs.
+
+Let's lay out some facts about rings:
 <table class="wikitable" style="text-align: center">
 
 <tbody><tr>
