@@ -1,11 +1,11 @@
 Predicting endzones in Apex Legends is key to consistent success for both zone and edge teams in **competitive** Apex. Predicting zones in ranked is of little importance and will be discussed below.
 
 At the start of Season 6 the algorithm for how zones pulled was changed by the developers. After that point, many teams stated that predicting zones was too hard, impossible, and started to ditch the strategy entirely. Today some folks in the pro community still think that. However, that is not true, zones can be predicted with greater than 90% accuracy in the current system. Gnaske from the EMEA region predicted with >90% accuracy in a tournament a few months after the zone changes which gave evidence that somebody had figured out a way to predict them with high degrees of success. Since that time other folks have claimed high accuracy for predicting endzones such as Raven, Teq, SeaLion, ZDavis, & some random dude (myself). I'm sure there are others out there not listed who can also predict with high accuracy.
-
-# Vector Addition & Subtraction
-Vector Addition
+ 
+## Vector Addition & Subtraction
+Vector Addition\n
 ![Vector Addition](https://www.varsitytutors.com/assets/vt-hotmath-legacy/hotmath_help/topics/adding-and-subtracting-vectors/addition.gif)
-Vector Subtraction
+Vector Subtraction\n
 ![Vector Subtraction](https://www.varsitytutors.com/assets/vt-hotmath-legacy/hotmath_help/topics/adding-and-subtracting-vectors/subtraction.gif)
 
 # What are the constraints and what do we know about how zones work?
