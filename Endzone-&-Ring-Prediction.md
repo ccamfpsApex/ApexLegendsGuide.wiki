@@ -15,6 +15,8 @@ Draw the vectors one after another, placing the initial point of each successive
 ### What are the vectors we need in Apex Legends for predicting zones?
 First, we need to think about the map as a coordinate system (or grid) where the middle of the map is at the _origin_ of our grid as below. To find the middle of any map, draw 2 diagonals from the corners, X marks the spot!<br/>
 <img src="https://user-images.githubusercontent.com/102396160/164802076-97c4cedf-39ad-415c-a845-476a98c25c26.png" width="500" height="500">
+<br/>
+Let's focus on predicting Ring 3, meaning that we have the Ring 1 & 2 information. Ring 3 prediction is what teams do off spawn, i.e. they scan for Ring 2 and then predict for Ring 3+.
 
 # What are the constraints and what do we know about how zones work?
 1. The endzone for a game is chosen at the start of the game, the rest of the rings are built up in reverse from the endzone from Ring 6 to 1.
