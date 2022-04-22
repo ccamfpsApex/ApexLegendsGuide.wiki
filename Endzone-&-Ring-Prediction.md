@@ -4,11 +4,13 @@ At the start of Season 6 the algorithm for how zones pulled was changed by the d
  
 # Vector Addition & Subtraction
 ### Triangle Method
-Draw the vectors one after another, placing the initial point of each successive vector at the terminal point of the previous vector. Then draw the resultant from the initial point of the first vector to the terminal point of the last vector.
+Draw the vectors one after another, placing the initial point of each successive vector at the terminal point of the previous vector. Then draw the resultant from the initial point of the first vector to the terminal point of the last vector. [Read more on vectors here](https://www.varsitytutors.com/hotmath/hotmath_help/topics/adding-and-subtracting-vectors#:~:text=To%20add%20or%20subtract%20two,v2%E2%9F%A9%20be%20two%20vectors.&text=The%20sum%20of%20two%20or,method%20or%20the%20triangle%20method%20.)
 ### Vector Addition<br/>
 ![Vector Addition](https://www.varsitytutors.com/assets/vt-hotmath-legacy/hotmath_help/topics/adding-and-subtracting-vectors/addition.gif)<br/>
 ### Vector Subtraction<br/>
 ![Vector Subtraction](https://www.varsitytutors.com/assets/vt-hotmath-legacy/hotmath_help/topics/adding-and-subtracting-vectors/subtraction.gif)<br/>
+
+### What are the vectors in Apex Legends?
 
 # What are the constraints and what do we know about how zones work?
 1. The endzone for a game is chosen at the start of the game, the rest of the rings are built up in reverse from the endzone from Ring 6 to 1.
