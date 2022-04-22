@@ -11,7 +11,7 @@ Draw the vectors one after another, placing the initial point of each successive
 ![Vector Subtraction](https://www.varsitytutors.com/assets/vt-hotmath-legacy/hotmath_help/topics/adding-and-subtracting-vectors/subtraction.gif)<br/>
 
 ### What are the vectors we need in Apex Legends for predicting zones?
-First, we need to think about the map as a coordinate system (or grid) where the middle of the map is at the _origin_ of our grid as below.<br/>
+First, we need to think about the map as a coordinate system (or grid) where the middle of the map is at the _origin_ of our grid as below. To find the middle of any map, draw 2 diagonals from the corners, X marks the spot!<br/>
 <img src="https://user-images.githubusercontent.com/102396160/164802076-97c4cedf-39ad-415c-a845-476a98c25c26.png" width="500" height="500">
 
 # What are the constraints and what do we know about how zones work?
