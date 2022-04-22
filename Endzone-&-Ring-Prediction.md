@@ -10,7 +10,9 @@ Draw the vectors one after another, placing the initial point of each successive
 ### Vector Subtraction<br/>
 ![Vector Subtraction](https://www.varsitytutors.com/assets/vt-hotmath-legacy/hotmath_help/topics/adding-and-subtracting-vectors/subtraction.gif)<br/>
 
-### What are the vectors in Apex Legends?
+### What are the vectors we need in Apex Legends for predicting zones?
+First, we need to think about the map as a coordinate system (or grid) where the middle of the map is at the _origin_ of our grid as below.
+
 
 # What are the constraints and what do we know about how zones work?
 1. The endzone for a game is chosen at the start of the game, the rest of the rings are built up in reverse from the endzone from Ring 6 to 1.
