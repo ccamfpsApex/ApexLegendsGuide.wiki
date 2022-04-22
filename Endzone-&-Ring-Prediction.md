@@ -3,7 +3,7 @@ Predicting endzones in Apex Legends is key to consistent success for both zone a
 At the start of Season 6 the algorithm for how zones pulled was changed by the developers. After that point, many teams stated that predicting zones was too hard, impossible, and started to ditch the strategy entirely. Today some folks in the pro community still think that. However, that is not true, zones can be predicted with greater than 90% accuracy in the current system. Gnaske from the EMEA region predicted with >90% accuracy in a tournament a few months after the zone changes which gave evidence that somebody had figured out a way to predict them with high degrees of success. Since that time other folks have claimed high accuracy for predicting endzones such as Raven, Teq, SeaLion, ZDavis, & some random dude (myself). I'm sure there are others out there not listed who can also predict with high accuracy.
 
 # Vector Addition & Subtraction
-[MATH](https://gfycat.com/costlyunevengilamonster-mathematics-rick-and-morty-mr-goldenfold-math)
+![MATH](https://gfycat.com/costlyunevengilamonster-mathematics-rick-and-morty-mr-goldenfold-math.gif)
 
 # What are the constraints and what do we know about how zones work?
 1. The endzone for a game is chosen at the start of the game, the rest of the rings are built up in reverse from the endzone from Ring 6 to 1.
