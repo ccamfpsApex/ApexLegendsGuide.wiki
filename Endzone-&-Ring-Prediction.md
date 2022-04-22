@@ -12,7 +12,7 @@ Draw the vectors one after another, placing the initial point of each successive
 
 ### What are the vectors we need in Apex Legends for predicting zones?
 First, we need to think about the map as a coordinate system (or grid) where the middle of the map is at the _origin_ of our grid as below.
-![Worlds Edge w/ Grid](https://user-images.githubusercontent.com/102396160/164802076-97c4cedf-39ad-415c-a845-476a98c25c26.png =500x500)
+![Worlds Edge w/ Grid](https://user-images.githubusercontent.com/102396160/164802076-97c4cedf-39ad-415c-a845-476a98c25c26.png | width=500)
 
 
 # What are the constraints and what do we know about how zones work?
