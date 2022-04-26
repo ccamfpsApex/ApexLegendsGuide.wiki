@@ -24,9 +24,14 @@ Let's focus on predicting Ring 3, meaning that we have the Ring 1 & 2 informatio
 2. Take the vector from center ring 1 to center ring 2 as V2.
 3. Add or subtract the vectors to get V3'. Raw vector prediction for the endzone is the end of V3' with origin center ring 1.
 <br/>
+<img src="https://user-images.githubusercontent.com/102396160/165351754-8160687e-7068-4b31-b6d9-b305e2cbdfba.png" width="750" height="750">
+<br/>
 
-![ALGSGrandFinalsGame2WorldsEdgeOct19V1](https://user-images.githubusercontent.com/102396160/165351754-8160687e-7068-4b31-b6d9-b305e2cbdfba.png)
+Above, we took the vector direction from the closest point along the ring 1 edge to center map as V1. There was no intersection with ring 2 so the vector doesn't change at all. Then we calculated vector V2 from the center of ring 1 to the center of ring 2. These are the two vectors we will work with.
 
+<br/>
+<img src="https://user-images.githubusercontent.com/102396160/165352412-35fbd473-8673-416a-beef-50650f48dcaf.png" width="750" height="750">
+<br/>
 
 To calculate ring 4 zone, take the vector direction from center ring 1 to center point of ring 2 as V2. V2 magnitude is along this orientation where the zone 3 edge intersects. OR take the vector direction from the closest point along the ring 2 edge to center ring 1, the magnitude is wherever the vector doesn't intersect with ring 3. Then take the vector from center ring 2 to center ring 3 as V3. Add or subtract vectors to get V4`. Raw vector prediction for the endzone is at end of V4' with origin center ring 2
 
