@@ -50,11 +50,15 @@ Prediction with ring information after 4 works in the same way but generally fol
 # Counterpull
 Let's define a counterpull as when any of the vectors have to be subtracted. Counterpulls happen more often than one thinks in the game but it typically occurs after ring 3 so the map change isn't that great compared to it happening on ring 2 or 3 as the map is much larger when it's ring 1 and 2 (the counterpull information would be shown after).
 
-# What is _Raw _Vector Prediction?
+# What is _Raw_ Vector Prediction?
 There are constraints for how zones should work. The vector method gives us a first pass on prediction but we need to refine it with other things we know about the game. We need to make a weighted decision from all of the information we know and use probability to help us determine where the zone is most likely to end. Let's go back to counterpulls and how probability affects our prediction. With every prediction we should be subtracting the first vector from the second as it's possible there's a counterpull. Most of the time however this vector lands on dead space or areas where there are few zones whereas our vector from addition will land on a "good" spot.
 
 # What if the counterpull is a tossup?
 Assume it's ring 2 and ring 3 can pull towards the NW corner of Thermal at the 2 building compound (green) or the S/SE corner of Thermal at the scaffolding next to lava of ring 2 (red), it's a big gap. 
+
+<br/>
+<img src="https://user-images.githubusercontent.com/102396160/165359019-4b491626-5648-49cb-bf08-3447bcb0013e.png" width="750" height="750">
+<br/>
 
 # Zone Prediction Thought Process
 The team is choosing which location to pick and play for zone, at the risk of this being an edge spot if the ring pulls opposite. In this situation, I'd argue the team should play from the NW corner because that's an easier spot to play edge from in the event the zone pulls opposite. If the team plays S/SE and then the zone pulls NW, that's a harder edge play. Playing in the middle tower is also an option in this scenario because the team will likely make it past ring 3 either way as that spot is likely to be in until ring 3 in both scenarios. This is also dependant on enemy team density. Some locations may be packed full of teams and if the zone pulls out of that location, playing edge can become a fustercluck because there's so many teams that now have to rotate. It _is_ game/lobby/team comp/etc dependent. We also need to consider which location has better early game vs late game spots. The southern part of thermal has very good late game spots compared to that of the northern side, leaning more weight on our decision to play the 2 building marked in green. Finally, there are a TON of zones that end in thermal but there are more that end north of the tower than south of it. Weighing all the pros of the green position, strong early game, weak late game (not many more spots open up late game), and more zones.
@@ -68,7 +72,13 @@ The team is choosing which location to pick and play for zone, at the risk of th
 6. When the edge of the next zone is touching the edge of the current zone, it's very likely to continue pulling that direction and not center up. If there is a gap, no matter how small, between the edges of the current zone and next, it will pull more towards the center.
 7. There are "random" zonepulls, counterpulls, that can drastically affect the endzone. These are not entirely random however as the zone can still be predicted, it's simply a matter of _when_ this occurs and the likelihood of it happening.
 
-Let's lay out some facts about rings:
+# Example of "centering up" Via Non-touching Ring Edges
+When the _closest_ edges of the rings are not touching, the zone is likely to center up more towards the middle than pull hard to an edge.
+<br/>
+![ringEdge](https://user-images.githubusercontent.com/102396160/165360632-d3161d72-63db-4029-9280-bcabcd8307f4.png)
+<br/>
+
+# Ring Specs:
 <table class="wikitable" style="text-align: center">
 
 <tbody><tr>
