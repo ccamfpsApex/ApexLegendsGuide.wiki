@@ -1,6 +1,6 @@
 Predicting endzones in Apex Legends is key to consistent success for both zone and edge teams in **competitive** Apex. Predicting zones in ranked is of little importance and will be discussed below.
 
-At the start of Season 6 the algorithm for how zones pulled was changed by the developers. After that point, many teams stated that predicting zones was too hard, impossible, and started to ditch the strategy entirely. Today some folks in the pro community still think that. However, that is not true, zones can be predicted with greater than 90% accuracy in the current system. Gnaske from the EMEA region predicted with >90% accuracy in a tournament a few months after the zone changes which gave evidence that somebody had figured out a way to predict them with high degrees of success. Since that time other folks have claimed high accuracy for predicting endzones such as Raven, Teq, SeaLion, ZDavis, & some random dude (myself). I'm sure there are others out there not listed who can also predict with high accuracy.
+At the start of Season 6 the algorithm for how zones pulled was changed by the developers. After that point, many teams stated that predicting zones was too hard and ditched it as a viable strategy to use all the time. This along with economy changes led to what we now call _edge _ play. However, zones can be predicted with greater than 90% accuracy in the current system and playing zone can thus be a viable strategy depending on dropspot/game specifics. Gnaske from the EMEA region predicted with >90% accuracy in a tournament a few months after the zone changes which gave evidence that somebody had figured out a way to predict them with high degrees of success. Since that time other folks have claimed high accuracy for predicting endzones such as Raven, Teq, SeaLion, ZDavis, & some random dude (myself). I'm sure there are others out there not listed who can also predict with high accuracy.
 
 
 # Vector Addition & Subtraction
@@ -33,7 +33,17 @@ Above, we took the vector direction from the closest point along the ring 1 edge
 <img src="https://user-images.githubusercontent.com/102396160/165352412-35fbd473-8673-416a-beef-50650f48dcaf.png" width="750" height="750">
 <br/>
 
-To calculate ring 4 zone, take the vector direction from center ring 1 to center point of ring 2 as V2. V2 magnitude is along this orientation where the zone 3 edge intersects. OR take the vector direction from the closest point along the ring 2 edge to center ring 1, the magnitude is wherever the vector doesn't intersect with ring 3. Then take the vector from center ring 2 to center ring 3 as V3. Add or subtract vectors to get V4`. Raw vector prediction for the endzone is at end of V4' with origin center ring 2
+Prediction with the vectors doesn't have to be pinpoint. Going to within 50-75m will suffice for most predictions as the way to play such space doesn't change within that range. In other words, our error margin is around 75 meters or the length of a wraith portal. Anything closer than that we count as a successful prediction. Additionally, think of the vectors as individual pieces that you visualize in your head with the map as a background. It helps when the vectors have to be added OR subtracted. Notice above there was an OR subtracted clause. The "random" zone pulls or "hard" pulls where the next zone shifts very differently to the preceding ones are such cases. Below, see the resulting vector in dark blue.
+
+<br/>
+<img src="https://user-images.githubusercontent.com/102396160/165354673-85aea5d0-3437-4f9c-818f-57eeeff51dd3.png" width="750" height="750">
+<br/>
+
+# Ring 4 Raw Vector Prediction
+1. Take the vector direction from center ring 1 to center point of ring 2 as V2. V2 magnitude is along this orientation where the zone 3 edge intersects. OR take the vector direction from the closest point along the ring 2 edge to center ring 1, the magnitude is wherever the vector doesn't intersect with ring 3.
+2. Take the vector from center ring 2 to center ring 3 as V3.
+3. Add or subtract vectors to get V4`. Raw vector prediction for the endzone is at end of V4' with origin center ring 2
+
 
 
 # What are the constraints and what do we know about how zones work?
@@ -101,3 +111,9 @@ Let's lay out some facts about rings:
 Before Ring 1 is shown, there's a minute at the beginning of the game where nothing is shown on the map. Ring 2 information can still be scanned at this time.
 
 From the table, Ring 2 is larger than half of Ring 1 and Ring 3 is larger than half of Ring 2. This means that the center of Ring 1 will never be on the edge of Ring 2 and same thing for Rings 2 to 3. Compare this to the size reductions from 3->4 and 4->5 where each of the consecutive rings are half the size of the previous, meaning that if the next Ring pulls to the absolute edge, the center of the previous ring will be touching the very edge of the next ring. In other words, if it's currently Ring 3, Ring 4 can pull all the way to the edge of Ring 3, touching the outer edge of Ring 3 AND simultaneously touching the center of Ring 3. Visualize the rings in your head as games go on so you can get a sense of the size reductions.
+
+
+
+
+TODO:
+1. Visual subtraction example.
