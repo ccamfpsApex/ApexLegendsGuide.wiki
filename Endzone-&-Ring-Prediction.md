@@ -57,8 +57,9 @@ There are constraints for how zones should work. The vector method gives us a fi
 Assume it's ring 2 and ring 3 can pull towards the NW corner of Thermal at the 2 building compound (green) or the S/SE corner of Thermal at the scaffolding next to lava of ring 2 (red), it's a big gap. 
 
 <br/>
-<img src="https://user-images.githubusercontent.com/102396160/165359019-4b491626-5648-49cb-bf08-3447bcb0013e.png" width="750" height="750">
+<img src="https://user-images.githubusercontent.com/102396160/165360856-9bcec1e0-3cfa-4f8a-9f9d-1d333d243a98.png" width="500" height="500">
 <br/>
+
 
 # Zone Prediction Thought Process
 The team is choosing which location to pick and play for zone, at the risk of this being an edge spot if the ring pulls opposite. In this situation, I'd argue the team should play from the NW corner because that's an easier spot to play edge from in the event the zone pulls opposite. If the team plays S/SE and then the zone pulls NW, that's a harder edge play. Playing in the middle tower is also an option in this scenario because the team will likely make it past ring 3 either way as that spot is likely to be in until ring 3 in both scenarios. This is also dependant on enemy team density. Some locations may be packed full of teams and if the zone pulls out of that location, playing edge can become a fustercluck because there's so many teams that now have to rotate. It _is_ game/lobby/team comp/etc dependent. We also need to consider which location has better early game vs late game spots. The southern part of thermal has very good late game spots compared to that of the northern side, leaning more weight on our decision to play the 2 building marked in green. Finally, there are a TON of zones that end in thermal but there are more that end north of the tower than south of it. Weighing all the pros of the green position, strong early game, weak late game (not many more spots open up late game), and more zones.
