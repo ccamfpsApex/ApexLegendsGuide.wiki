@@ -33,7 +33,7 @@ Above, we took the vector direction from the closest point along the ring 1 edge
 <img src="https://user-images.githubusercontent.com/102396160/165352412-35fbd473-8673-416a-beef-50650f48dcaf.png" width="750" height="750">
 <br/>
 
-Prediction with the vectors doesn't have to be pinpoint. Going to within 50-75m will suffice for most predictions as the way to play such space doesn't change within that range. In other words, our error margin is around 75 meters or the length of a wraith portal. Anything closer than that we count as a successful prediction. Additionally, think of the vectors as individual pieces that you visualize in your head with the map as a background. It helps when the vectors have to be added OR subtracted. Notice above there was an OR subtracted clause. The "random" zone pulls or "hard" pulls where the next zone shifts very differently to the preceding ones are such cases. Below, see the resulting vector in dark blue.
+Prediction with the vectors doesn't have to be pinpoint. Going to within 50-75m will suffice for most predictions as the way to play such space doesn't change within that range. In other words, our error margin is around 75 meters or the length of a wraith portal. Anything closer than that we count as a successful prediction. Additionally, think of the vectors as individual pieces that you visualize in your head with the map as a background. It helps when the vectors have to be added OR subtracted. Notice above there was an OR subtracted clause. The "random" zone pulls or "hard" pulls where the next zone shifts very differently to the preceding ones are such cases that we call counterpulls. Below, see the resulting vector in dark blue.
 
 <br/>
 <img src="https://user-images.githubusercontent.com/102396160/165354673-85aea5d0-3437-4f9c-818f-57eeeff51dd3.png" width="750" height="750">
@@ -44,16 +44,29 @@ Prediction with the vectors doesn't have to be pinpoint. Going to within 50-75m 
 2. Take the vector from center ring 2 to center ring 3 as V3.
 3. Add or subtract vectors to get V4`. Raw vector prediction for the endzone is at end of V4' with origin center ring 2
 
+<br/>
+Prediction with ring information after 4 works in the same way but generally folks know where it's going to pull by then.
 
+# Counterpull
+Let's define a counterpull as when any of the vectors have to be subtracted. Counterpulls happen more often than one thinks in the game but it typically occurs after ring 3 so the map change isn't that great compared to it happening on ring 2 or 3 as the map is much larger when it's ring 1 and 2 (the counterpull information would be shown after).
+
+# What is _Raw _Vector Prediction?
+There are constraints for how zones should work. The vector method gives us a first pass on prediction but we need to refine it with other things we know about the game. We need to make a weighted decision from all of the information we know and use probability to help us determine where the zone is most likely to end. Let's go back to counterpulls and how probability affects our prediction. With every prediction we should be subtracting the first vector from the second as it's possible there's a counterpull. Most of the time however this vector lands on dead space or areas where there are few zones whereas our vector from addition will land on a "good" spot.
+
+# What if the counterpull is a tossup?
+Assume it's ring 2 and ring 3 can pull towards the NW corner of Thermal at the 2 building compound (green) or the S/SE corner of Thermal at the scaffolding next to lava of ring 2 (red), it's a big gap. 
+
+# Zone Prediction Thought Process
+The team is choosing which location to pick and play for zone, at the risk of this being an edge spot if the ring pulls opposite. In this situation, I'd argue the team should play from the NW corner because that's an easier spot to play edge from in the event the zone pulls opposite. If the team plays S/SE and then the zone pulls NW, that's a harder edge play. Playing in the middle tower is also an option in this scenario because the team will likely make it past ring 3 either way as that spot is likely to be in until ring 3 in both scenarios. This is also dependant on enemy team density. Some locations may be packed full of teams and if the zone pulls out of that location, playing edge can become a fustercluck because there's so many teams that now have to rotate. It _is_ game/lobby/team comp/etc dependent. We also need to consider which location has better early game vs late game spots. The southern part of thermal has very good late game spots compared to that of the northern side, leaning more weight on our decision to play the 2 building marked in green. Finally, there are a TON of zones that end in thermal but there are more that end north of the tower than south of it. Weighing all the pros of the green position, strong early game, weak late game (not many more spots open up late game), and more zones.
 
 # What are the constraints and what do we know about how zones work?
 1. The endzone for a game is chosen at the start of the game, the rest of the rings are built up in reverse from the endzone from Ring 6 to 1.
 2. For any Ring, more than 50% of the ring will be playable space. Rings pull away from mountains, out of bounds areas, and PvE areas. These areas can influence ring pulls and generally make prediction harder.
-3. There are a finite number of endzones and they are **not** evenly spread around the map. They are clustered, more on this later.
+3. There are a finite number of endzones and they are **not** evenly spread around the map. They are clustered. Use the clustering of zones to weight predictions.
 4. Zones typically don't end in buildings as to avoid heal offs. Most heal off zones have been removed.
 5. When the endzone is further from the center of the map, it's more likely to continue pulling that direction. Think zones that end in Trials, Thermal, Lava City, Dome, Climitizer. When it's closer to the center of the map, there's more variance in the zones. Think Harvester, Frag, Landslide, Lava Siphon. When the zone is pulling more towards the center and the consequent zones are hard pulling to the edge of the first or second ring, it's likely to counterpull and **not** continue pulling to the same edge.
 6. When the edge of the next zone is touching the edge of the current zone, it's very likely to continue pulling that direction and not center up. If there is a gap, no matter how small, between the edges of the current zone and next, it will pull more towards the center.
-7. There are "random" zonepulls that can drastically affect the endzone. These are not entirely random however as the zone can still be predicted, it's simply a matter of _when_ this occurs. More on this later.
+7. There are "random" zonepulls, counterpulls, that can drastically affect the endzone. These are not entirely random however as the zone can still be predicted, it's simply a matter of _when_ this occurs and the likelihood of it happening.
 
 Let's lay out some facts about rings:
 <table class="wikitable" style="text-align: center">
