@@ -19,7 +19,17 @@ First, we need to think about the map as a coordinate system (or grid) where the
 
 Let's focus on predicting Ring 3, meaning that we have the Ring 1 & 2 information. Ring 3 prediction is what teams do off spawn, i.e. they scan for Ring 2 and then predict for Ring 3+.
 
-TO BE CONTINUED
+# Ring 3 Raw Vector Prediction
+1. Take the vector direction from center map to center point of ring 1 as V1, V1 magnitude is along this orientation where the zone 2 edge intersects. OR take the vector direction from the closest point along the ring 1 edge to center map, the magnitude is wherever the vector doesn't intersect with ring 2.
+2. Take the vector from center ring 1 to center ring 2 as V2.
+3. Add or subtract the vectors to get V3'. Raw vector prediction for the endzone is the end of V3' with origin center ring 1.
+<br/>
+
+![ALGSGrandFinalsGame2WorldsEdgeOct19V1](https://user-images.githubusercontent.com/102396160/165351754-8160687e-7068-4b31-b6d9-b305e2cbdfba.png)
+
+
+To calculate ring 4 zone, take the vector direction from center ring 1 to center point of ring 2 as V2. V2 magnitude is along this orientation where the zone 3 edge intersects. OR take the vector direction from the closest point along the ring 2 edge to center ring 1, the magnitude is wherever the vector doesn't intersect with ring 3. Then take the vector from center ring 2 to center ring 3 as V3. Add or subtract vectors to get V4`. Raw vector prediction for the endzone is at end of V4' with origin center ring 2
+
 
 # What are the constraints and what do we know about how zones work?
 1. The endzone for a game is chosen at the start of the game, the rest of the rings are built up in reverse from the endzone from Ring 6 to 1.
