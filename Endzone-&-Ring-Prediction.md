@@ -68,7 +68,7 @@ The team is choosing which location to pick and play for zone, at the risk of th
 3. There are a finite number of endzones and they are **not** evenly spread around the map. They are clustered. Use the clustering of zones to weight predictions.
 4. Zones typically don't end in buildings as to avoid heal offs. Most heal off zones have been removed.
 5. When the endzone is further from the center of the map, it's more likely to continue pulling that direction. Think zones that end in Trials, Thermal, Lava City, Dome, Climitizer. When it's closer to the center of the map, there's more variance in the zones. Think Harvester, Frag, Landslide, Lava Siphon. When the zone is pulling more towards the center and the consequent zones are hard pulling to the edge of the first or second ring, it's likely to counterpull and **not** continue pulling to the same edge.
-6. When the edge of the next zone is touching the edge of the current zone, it's very likely to continue pulling that direction and not center up. If there is a gap, no matter how small, between the edges of the current zone and next, it will pull more towards the center.
+6. When the edge of the next zone is touching the edge of the current zone, it's likely to continue pulling that direction and not center up unless there's a counterpull. If there is a gap, no matter how small, between the edges of the current zone and next, it will pull more towards the center.
 7. There are "random" zonepulls, counterpulls, that can drastically affect the endzone. These are not entirely random however as the zone can still be predicted, it's simply a matter of _when_ this occurs and the likelihood of it happening.
 8. The zone algorithm is the same for all the maps.
 
