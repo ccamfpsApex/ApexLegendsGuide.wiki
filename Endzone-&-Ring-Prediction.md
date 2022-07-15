@@ -38,7 +38,7 @@ Prediction with the vectors doesn't have to be pinpoint. Going to within 50-75m 
 <br/>
 
 # Ring 4 Raw Vector Prediction
-1. Take the vector direction from center ring 1 to center point of ring 2 as V2. V2 magnitude is along this orientation where the zone 3 edge intersects. OR take the vector direction from the closest point along the ring 2 edge to center ring 1, the magnitude is wherever the vector doesn't intersect with ring 3.
+1. Take the vector direction from center ring 1 to center point of ring 2 as V2. V2 magnitude is along this orientation where the zone 3 edge intersects. OR take the vector direction from the closest point along the ring 2 edge to center ring 1, the magnitude is wherever the vector doesn't intersect with ring 3. Whichever is shortest is the usual candidate.
 2. Take the vector from center ring 2 to center ring 3 as V3.
 3. Add or subtract vectors to get V4`. Raw vector prediction for the endzone is at end of V4' with origin center ring 2
 
