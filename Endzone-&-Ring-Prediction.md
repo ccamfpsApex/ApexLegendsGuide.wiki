@@ -46,7 +46,7 @@ Prediction with the vectors doesn't have to be pinpoint. Going to within 50-75m 
 Prediction with ring information after 4 works in the same way but generally folks know where it's going to pull by then.
 
 # Counterpull
-Let's define a counterpull as when any of the vectors have to be subtracted. Counterpulls happen more often than one thinks in the game but it typically occurs after ring 3 so the map change isn't that great compared to it happening on ring 2 or 3 as the map is much larger when it's ring 1 and 2 (the counterpull information would be shown after).
+Let's define a counterpull as when any of the vectors have to be subtracted. Counterpulls happen more often than one thinks in the game but it typically occurs after ring 3 so the map change isn't that great compared to it happening on ring 2 or 3 as the map is much larger when it's ring 1 and 2 (the counterpull information would be shown after). If the zone counterpulls, it's likely to continue to yo-yo back and forth.
 
 # What is _Raw_ Vector Prediction?
 There are constraints for how zones should work. The vector method gives us a first pass on prediction but we need to refine it with other things we know about the game. We need to make a weighted decision from all of the information we know and use probability to help us determine where the zone is most likely to end. Let's go back to counterpulls and how probability affects our prediction. With every prediction we should be subtracting the first vector from the second as it's possible there's a counterpull. Most of the time however this vector lands on dead space or areas where there are few zones whereas our vector from addition will land on a "good" spot.
