@@ -1,0 +1,1 @@
+All games are not certifiably winnable in BR, especially in competitive Apex. There may be extreme instances where a Dome team wins a Trials game but it's only possible due to opportunities presenting themselves and then being taken advantage of. Sometimes this is timing or another team's mistake.
